@@ -3,6 +3,16 @@
 	⚠️ゲーム開発者は触らないでください⚠️
 
 
+## v2.23.0
+- fix: vite.electron.config.ts参照修正・依存整理、sysmenu_draw_hの表示不具合対策
+
+- package.json の app/app_bld が旧ファイル名 electron.vite.config.ts を
+  参照していた不整合を修正し、bun run app が起動できるようにした
+- rimraf依存除去、@famibee/skynovel_esm の file: 参照を通常バージョンへ復帰
+- sysmenu_draw_h: [trans]反映前の古い値を参照してしまうボタン位置ズレを修正
+- タイトル画面: サブ画面から戻った際にボタンが無反応になる不具合の対策として、
+  再描画の度に enable_event を有効化するようにした
+
 ## v2.22.0
 - refactor: electron-vite を廃止し Vite + vite-plugin-electron 構成に移行
 	- add(vite.electron.config.ts): main/preload/renderer を vite-plugin-electron/simple でビルド
