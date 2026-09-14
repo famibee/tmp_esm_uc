@@ -2,6 +2,10 @@
 	[sys_title_start]
 
 *redraw
+	; _archive等サブ画面から戻った際、enable_eventがfalseのまま
+	; 戻ってくる経路があり、ボタンがクリック・フォーカスとも
+	; 反応しなくなる不具合対策。再描画の度に必ず有効化しておく
+	[enable_event enabled=true]
 	[img fn=title layer=base left=0 top=0 width=&const.sn.config.window.width height=&const.sn.config.window.height]
 	[img layer=0]
 	[img layer=1]

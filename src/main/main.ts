@@ -61,6 +61,7 @@ app.whenReady().then(async ()=> {
 	const w = guiWin = appMain.initRenderer(
 		resolve(__dirname, '../preload/preload.mjs'),
 		pkg.version,
+		pkg.homepage,
 	)
 	.on('close', ()=> app.exit());
 
@@ -78,7 +79,7 @@ app.whenReady().then(async ()=> {
 			{label: 'このアプリについて', click: ()=> openAboutWindow({
 				icon_path,
 				package_json_dir,
-				copyright	: 'Copyright '+ pkg.appCopyright +' 2025',
+				copyright	: 'Copyright '+ pkg.appCopyright +' 2026',
 				// description	: ' ',	// 詳細が不要ならコメントイン
 				license		: '',
 				use_version_info	: false,
