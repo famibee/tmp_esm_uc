@@ -8,23 +8,28 @@
 	{
 		"ja": {
 			"ok"	: "了解",
-			"cancel": "キャンセル"
+			"cancel": "キャンセル",
+			"dontask": "次からこの確認をしない"
 		},
 		"es": {
 			"ok"	: "entendido",
-			"cancel": "Cancelar"
+			"cancel": "Cancelar",
+			"dontask": "No volver a preguntar"
 		},
 		"en": {
 			"ok"	: "ok",
-			"cancel": "cancel"
+			"cancel": "cancel",
+			"dontask": "Don't ask again"
 		},
 		"cn": {
 			"ok"	: "收到",
-			"cancel": "取消"
+			"cancel": "取消",
+			"dontask": "不再询问"
 		},
 		"ct": {
 			"ok"	: "收到",
-			"cancel": "取消"
+			"cancel": "取消",
+			"dontask": "不再詢問"
 		}
 	}
 [endlet_ml]
@@ -35,7 +40,23 @@
 	detail='プレイヤーが押下した結果をtmp:_yesnoに「y」か「n」で返す'
 
 	%mes='String||プレイヤーに質問したい文言'
+	%remember_key?='キー名|毎回確認する|指定すると「次からこの確認をしない」チェックを表示する。\nチェック＋了解 で sys:sn.dontAsk.キー名 に登録し、次回以降このダイアログを出さず「了解」を返す。\nキャンセル時は登録しない（否定を記憶するとその選択肢が無反応に見えるため）。\n登録の消去は設定画面の「確認ダイアログをリセット」（_config.sn *resetDontAsk）'
+	%pic?='画像ファイル名|なし|確認ダイアログに添えるサムネイル画像（クイックロード等）'
 ]
+	[let name=_ry_rk text=%remember_key|'']
+	; 「次から確認しない」でスキップ登録済み（＝肯定の答えを記憶）なら、ダイアログを
+	;	出さず即 'y' を返す。**否定は記憶しない**：記憶するとその選択肢が永久に無反応に
+	;	見えるため（_submenu.sn *title で jump *retry に落ちるだけになる）。
+	;	（dontAsk 未設定キーは undefined。text= には出さず cond= の比較でのみ触る）
+	;	抜ける前に通常フローの *exit と同じイベント再有効化を通す：呼び元
+	;	（_submenu.sn *title 等）は「ask_ync がイベントを有効化して返す」前提のため。
+	[let name=_ry_hit text="&_ry_rk != '' && sys:sn.dontAsk[_ry_rk] == 'y'"]
+	[let name=_yesno text='y' cond=_ry_hit]
+	[enable_event enabled=true cond=_ry_hit]
+	[enable_event enabled=true layer=mes_sysmenu cond=_ry_hit]
+	[set_focus to=null cond=_ry_hit]
+	[return cond=_ry_hit]
+
 	&tmpGameState = isGameState
 
 	[enable_event enabled=false]
@@ -46,8 +67,11 @@
 	[clear_event]
 
 	; 最新値で更新
+	;	rkは remember_key 省略時 '' になりうるが、[set_frame]は空文字テキストを
+	;	「属性が無い」扱いにして弾く（textは必須です）ため、val_dicのJSONへ同梱して
+	;	空文字でも全体としては非空文字列になるようにする
 	[let name=pic text=%pic|'']
-	[set_frame id=yesno var_name=val_dic text=#&'{"mes":"$mp:mes","pic":"$pic"}'#]
+	[set_frame id=yesno var_name=val_dic text=#&'{"mes":"$mp:mes","pic":"$pic","rk":"$_ry_rk"}'#]
 	[set_frame id=yesno var_name=val_ui_lang text=&lang]
 	[let_frame id=yesno var_name=val2ctrl function=true]
 
@@ -84,6 +108,11 @@
 *cancel
 	[se fn=&sysse_cancel buf=SYS]
 *exit
+	; 「次からこの確認をしない」チェック＋了解 のときだけ、次回スキップを登録する。
+	;	キャンセル（_yesno=='n'）では記憶しない（否定を記憶するとボタンが死んで見えるため）
+	[let_frame id=yesno var_name=val_dontask]
+	[let name="&'sys:sn.dontAsk.'+ _ry_rk" text='y' cond="_ry_rk != '' && const.sn.frm.yesno.val_dontask && _yesno == 'y'"]
+
 	[frame id=yesno visible=false]
 
 	[enable_event enabled=true]

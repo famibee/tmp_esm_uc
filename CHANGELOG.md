@@ -3,6 +3,11 @@
 	⚠️ゲーム開発者は触らないでください⚠️
 
 
+## v2.24.0
+- feat: [resume]/タイトルへ戻る確認に「次から確認しない」を追加
+	tmp_bluesで先行実装済みの[ask_ync remember_key=]機能を移植。
+	チェック＋了解でsys:sn.dontAsk.<キー名>に記憶し、以降そのダイアログを
+	スキップする。resume確認・タイトルへ戻る確認の2箇所に適用。
 ## v2.23.0
 - fix: vite.electron.config.ts参照修正・依存整理、sysmenu_draw_hの表示不具合対策
 
