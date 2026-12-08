@@ -3,9 +3,10 @@
 	⚠️ゲーム開発者は触らないでください⚠️
 
 
+## v2.24.4
+- upd: ライブラリ更新 (@famibee/skynovel_esm@2.5.2)
 ## v2.24.3
-- upd: ライブラリ更新
-	- @famibee/skynovel_esm@2.5.1
+- upd: ライブラリ更新 (@famibee/skynovel_esm@2.5.1)
 - docs(frames): 操作説明の履歴表示のホイール方向を上回転に修正
 
 履歴表示は [event key=upwheel] で予約しているが、
