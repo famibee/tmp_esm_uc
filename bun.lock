@@ -7,7 +7,7 @@
       "dependencies": {
         "@electron-toolkit/preload": "^3.0.2",
         "@electron-toolkit/utils": "^4.0.0",
-        "@famibee/skynovel_esm": "^2.5.2",
+        "@famibee/skynovel_esm": "^2.5.3",
         "about-window": "^1.15.2",
         "humane-js": "^3.2.2",
       },
@@ -74,7 +74,7 @@
 
     "@eslint/plugin-kit": ["@eslint/plugin-kit@0.7.3", "", { "dependencies": { "@eslint/core": "^1.2.1", "levn": "^0.4.1" } }, "sha512-IkO+/KEUvwbVpiURZg+P7zF74z5Jxe0UgJxVni+RtoHQ6IZieXaO02kmadomap/q+l6bc/jdPGGqTjhuZnuz1Q=="],
 
-    "@famibee/skynovel_esm": ["@famibee/skynovel_esm@2.5.2", "", { "dependencies": { "adm-zip": "^0.6.1", "electron-store": "^12.0.0", "fs-extra": "^11.4.1", "motion": "^15.0.1", "pixi.js": "^6.5.10" } }, "sha512-23hY9x7Rn0c1fPI0Q5MauvxLj88h20SWQVFcUpHIvh/Ni8xm7HnbyEuIHchaPcf7ZknvBwALmFOkymkIboAA5A=="],
+    "@famibee/skynovel_esm": ["@famibee/skynovel_esm@2.5.3", "", { "dependencies": { "adm-zip": "^0.6.1", "electron-store": "^12.0.0", "fs-extra": "^11.4.1", "motion": "^15.0.1", "pixi.js": "^6.5.10" } }, "sha512-hWMVynnk5kFx6pm0ATOzgodR/v6Psu9M3w3zMmlxPCc1CJpl770Kj3v2m5Bu6DSYcbW99lPHodxY/mRmVJ74lw=="],
 
     "@humanfs/core": ["@humanfs/core@0.19.2", "", { "dependencies": { "@humanfs/types": "^0.15.0" } }, "sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA=="],
 
@@ -532,7 +532,7 @@
 
     "flatted": ["flatted@3.6.1", "", {}, "sha512-y+dSAAo8rcx1/R6Z3XbZkNN2bou7nx+EhemVqSpklBZdLCxJbtCG4WnuGXrDanpFht8umbN0+4BLlf8wtDoLhg=="],
 
-    "form-data": ["form-data@4.0.6", "", { "dependencies": { "asynckit": "^0.4.0", "combined-stream": "^1.0.8", "es-set-tostringtag": "^2.1.0", "hasown": "^2.0.4", "mime-types": "^2.1.35" } }, "sha512-vKatAh4SlVfgbv+YtmhiRjhEMJsYpsG1Y2rMQtR+SVSbytsSD1YGzDIcrAJmdFec88u/+VoGmxnl+80gL1tRCQ=="],
+    "form-data": ["form-data@4.0.7", "", { "dependencies": { "asynckit": "^0.4.0", "combined-stream": "^1.0.8", "es-set-tostringtag": "^2.1.0", "hasown": "^2.0.4", "mime-types": "^2.1.35" } }, "sha512-ih1mhUKO67ZUiadFzRnVmvt++G5h/Cvz2+NBUrxB9ll8z89J3sTnvxRWFXPNttCUE0+XYUnWm8zrBx2xJ89J5g=="],
 
     "framer-motion": ["framer-motion@15.0.1", "", { "dependencies": { "motion-dom": "15.0.1", "motion-utils": "15.0.0" }, "peerDependencies": { "react": "^18.0.0 || ^19.0.0", "react-dom": "^18.0.0 || ^19.0.0", "remix": "^3.1.0" }, "optionalPeers": ["react", "react-dom", "remix"] }, "sha512-lYgjjb9z1kC9HqPf7XXNn8P2XMwONFHOVDR9leT8pFxMi5D2Lu0mGpe2FH8GAz+7vS35zS8GS+IK/+/QOoDcQA=="],
 

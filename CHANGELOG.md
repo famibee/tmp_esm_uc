@@ -3,6 +3,8 @@
 	⚠️ゲーム開発者は触らないでください⚠️
 
 
+## v2.24.5
+- upd: ライブラリ更新 (@famibee/skynovel_esm@2.5.3)
 ## v2.24.4
 - upd: ライブラリ更新 (@famibee/skynovel_esm@2.5.2)
 ## v2.24.3
