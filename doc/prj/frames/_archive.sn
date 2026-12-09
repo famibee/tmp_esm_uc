@@ -6,6 +6,11 @@
 	[event key='dom=archive:#close' label=*exit global=true]
 	[set_focus add='dom=archive:button']	; モーダルダイアログボタン
 
+	; 右クリックメニューの説明どおり、S／L キーでクイックセーブ／クイックロード
+	;	（セーブ画面などの表示中は *quick_save/*quick_load 側の isGameState で何もしない）
+	[event global=true call=true key=s label=*quick_save]
+	[event global=true call=true key=l label=*quick_load]
+
 [let_ml name=dicUI]
 	{
 		"ja": {

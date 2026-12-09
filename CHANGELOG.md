@@ -3,6 +3,16 @@
 	⚠️ゲーム開発者は触らないでください⚠️
 
 
+## v2.24.6
+- upd: ライブラリ更新 (@famibee/skynovel_esm@2.5.4)、electron 45.6.2・vite 8.4.2
+- fix(frames): 右クリックメニューに書いてあるS／Lキー（クイックセーブ／クイックロード）が効かない件を修正
+
+メニューの操作説明には「Sキー／Lキー」とあるが、_archive.sn に
+[event key=s]／[event key=l] が無く、画面のボタンからしか使えなかった。
+_archive.sn に2行を追加（既存プロジェクトへは同じ2行を足す）：
+	[event global=true call=true key=s label=*quick_save]
+	[event global=true call=true key=l label=*quick_load]
+
 ## v2.24.5
 - upd: ライブラリ更新 (@famibee/skynovel_esm@2.5.3)
 ## v2.24.4
