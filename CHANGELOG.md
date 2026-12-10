@@ -3,6 +3,8 @@
 	⚠️ゲーム開発者は触らないでください⚠️
 
 
+## v2.24.7
+- upd: ライブラリ更新 (@famibee/skynovel_esm@2.5.5, electron 45.7.0)
 ## v2.24.6
 - upd: ライブラリ更新 (@famibee/skynovel_esm@2.5.4)、electron 45.6.2・vite 8.4.2
 - fix(frames): 右クリックメニューに書いてあるS／Lキー（クイックセーブ／クイックロード）が効かない件を修正

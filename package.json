@@ -15,7 +15,7 @@
 	"dependencies": {
 		"@electron-toolkit/preload": "^3.0.2",
 		"@electron-toolkit/utils": "^4.0.0",
-		"@famibee/skynovel_esm": "^2.5.4",
+		"@famibee/skynovel_esm": "^2.5.5",
 		"about-window": "^1.15.2",
 		"humane-js": "^3.2.2"
 	},
@@ -24,7 +24,7 @@
 		"@electron-toolkit/eslint-config-ts": "^4.0.0",
 		"@electron-toolkit/tsconfig": "^2.0.0",
 		"@types/humane-js": "^3.2.4",
-		"electron": "^45.6.2",
+		"electron": "^45.7.0",
 		"electron-builder": "^26.18.0",
 		"vite": "^8.4.2",
 		"vite-plugin-electron": "^1.2.0"
