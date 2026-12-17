@@ -110,7 +110,8 @@
 				"ＢＧＭのみ": "Música de Fondo",
 				"ボイスのみ": "Volumen de voz",
 				"効果音のみ": "Efectos de sonido",
-				"システム音のみ": "Sonidos del sistema"
+				"システム音のみ": "Sonidos del sistema",
+				"ボイス再生中のBGM音量乗数": "Volumen de BGM durante la voz"
 			},
 			"system": {
 				"system-SubTitle": "sistema",
@@ -149,7 +150,8 @@
 				"ＢＧＭのみ": "BGM",
 				"ボイスのみ": "Voice",
 				"効果音のみ": "SFX",
-				"システム音のみ": "System"
+				"システム音のみ": "System",
+				"ボイス再生中のBGM音量乗数": "BGM volume multiplier during voice"
 			},
 			"system": {
 				"system-SubTitle": "System",
@@ -183,21 +185,22 @@
 				"既読自動改ページ待ち": "已读自动阅读换页等待速度"
 			},
 			"sound": {
-				"sound-SubTitle": "体积",
+				"sound-SubTitle": "音量",
 				"全体的": "整体音量",
 				"ＢＧＭのみ": "BGM音量",
-				"ボイスのみ": "VOICE的音量",
+				"ボイスのみ": "语音音量",
 				"効果音のみ": "音效音量",
-				"システム音のみ": "系统音效音量"
+				"システム音のみ": "系统音效音量",
+				"ボイス再生中のBGM音量乗数": "语音播放时的BGM音量倍率"
 			},
 			"system": {
 				"system-SubTitle": "系统",
-				"screen mode": "全屏・视窗模式",
+				"screen mode": "全屏・窗口模式",
 				"screen mode-Sub": "全屏",
 				"export-Sub": "播放数据备份",
 				"import-Sub": "恢复播放数据",
-				"export": "出口",
-				"import": "进口"
+				"export": "导出",
+				"import": "导入"
 			}
 		},
 		"ct": {
@@ -227,7 +230,8 @@
 				"ＢＧＭのみ": "BGM的音量",
 				"ボイスのみ": "VOICE的音量",
 				"効果音のみ": "音效的音量",
-				"システム音のみ": "系統音效的音量"
+				"システム音のみ": "系統音效的音量",
+				"ボイス再生中のBGM音量乗数": "語音播放時的BGM音量倍率"
 			},
 			"system": {
 				"system-SubTitle": "系統",

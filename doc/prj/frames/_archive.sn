@@ -84,14 +84,14 @@
 		},
 		"cn": {
 			"save": {
-				"screen name": "记录",
-				"セーブしますか？": "记录?",
-				"do_loadsave": "记录"
+				"screen name": "存档",
+				"セーブしますか？": "要存档吗？",
+				"do_loadsave": "存档"
 			},
 			"load": {
-				"screen name": "阅读",
-				"セーブしますか？": "你想读书吗？",
-				"do_loadsave": "读书"
+				"screen name": "读档",
+				"セーブしますか？": "要读取存档吗？",
+				"do_loadsave": "读取"
 			},
 			"non-text": {
 				"close": "文本历史",

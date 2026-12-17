@@ -22,7 +22,7 @@
 			"dontask": "Don't ask again"
 		},
 		"cn": {
-			"ok"	: "收到",
+			"ok"	: "确定",
 			"cancel": "取消",
 			"dontask": "不再询问"
 		},
