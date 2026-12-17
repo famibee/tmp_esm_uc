@@ -22,11 +22,4 @@ pass.json
 # Node.js Tools
 /node_modules/
 
-# SKYNovel Dev famibee's Work Folder
-/Work/
-
 *.LICENSE.txt
-
-# 非公開の記録と指示（git 管理外。公開物に書かない）
-/src/docs/CLAUDE.private.md
-/src/docs/TODO.private.md
